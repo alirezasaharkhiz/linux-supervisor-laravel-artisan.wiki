@@ -1,0 +1,2 @@
+Hi there
+ in this repo we are going to see single and multi run/runs of laravel artisan commands with Supervisor command
